@@ -1,0 +1,29 @@
+{
+  "name": "mongodb",
+  "version": "1.0.0",
+  "description": "A simple project to practice node js & MongoDB from zero to expert! ",
+  "keywords": [
+    "projects",
+    "node",
+    "js",
+    "mongodb"
+  ],
+  "homepage": "https://github.com/thnoxs/mongoDB#readme",
+  "bugs": {
+    "url": "https://github.com/thnoxs/mongoDB/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/thnoxs/mongoDB.git"
+  },
+  "license": "Apache-2.0",
+  "author": "Ankit Jaiswal",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --watch index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
